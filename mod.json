@@ -1,0 +1,24 @@
+{
+  "geode": "6.2.0",
+  "gd": {
+    "ios": "2.2091"
+  },
+  "id": "yourname.tickbot",
+  "name": "TickBot",
+  "version": "v0.3.0",
+  "developer": "yourname",
+  "description": "A small macro recorder and player for iOS.",
+  "settings": {
+    "macro-name": {
+      "type": "string",
+      "name": "Macro name",
+      "default": "macro1",
+      "filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-"
+    }
+  },
+  "resources": {
+    "sprites": [
+      "resources/*.png"
+    ]
+  }
+}
