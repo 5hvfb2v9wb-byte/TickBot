@@ -3,10 +3,10 @@
   "gd": {
     "ios": "2.2091"
   },
-  "id": "yourname.tickbot",
+  "id": "jacob.tickbot",
   "name": "TickBot",
   "version": "v0.3.0",
-  "developer": "yourname",
+  "developer": "jacobistoocool2",
   "description": "A small macro recorder and player for iOS.",
   "settings": {
     "macro-name": {
